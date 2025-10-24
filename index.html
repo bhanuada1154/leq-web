@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LetQuickly - AI Property Management Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <svg width="0" height="0" style="position: absolute;">
+        <defs>
+            <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+            </linearGradient>
+        </defs>
+    </svg>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-container">
+                    <svg class="logo-icon" width="50" height="50" viewBox="0 0 50 50" fill="none">
+                        <!-- House outline -->
+                        <path d="M25 5L45 20V40H35V25H15V40H5V20L25 5Z" stroke="#0891b2" stroke-width="2" fill="none"/>
+                        <!-- House roof -->
+                        <path d="M25 5L45 20H5L25 5Z" fill="#0891b2"/>
+                        <!-- Windows -->
+                        <rect x="20" y="28" width="6" height="6" fill="#0891b2"/>
+                        <rect x="29" y="28" width="6" height="6" fill="#0891b2"/>
+                        <!-- Key integrated in house -->
+                        <circle cx="35" cy="15" r="4" fill="#0891b2"/>
+                        <circle cx="35" cy="15" r="2" fill="white"/>
+                        <path d="M35 19L35 25" stroke="#0891b2" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M33 23L37 23L35 27L33 23Z" fill="#0891b2"/>
+                    </svg>
+                    <div class="logo-text-container">
+                        <span class="logo-text">LetQuickly</span>
+                        <span class="logo-tagline">AI Property Management Platform</span>
+                    </div>
+                </div>
+                <div class="logo-glow"></div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="join-waitlist-btn">Join Waitlist</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">LetQuickly</span>
+                    <span class="title-line">AI Property Management Platform</span>
+                </h1>
+                <p class="hero-subtitle">
+                    AI-powered smart property management platform for owners and tenants, simplified by LEQA.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary">
+                        <span>Get Started</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn-secondary">
+                        <i class="fas fa-play"></i>
+                        <span>Watch Demo</span>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="phone-header">
+                            <div class="phone-notch"></div>
+                            <div class="phone-nav">
+                                <i class="fas fa-arrow-left"></i>
+                                <span>Payments</span>
+                                <button class="add-btn">ADD</button>
+                            </div>
+                        </div>
+                        <div class="phone-content">
+                            <div class="summary-cards">
+                                <div class="summary-card overdue">
+                                    <div class="card-icon">!</div>
+                                    <div class="card-content">
+                                        <span class="card-label">Overdue</span>
+                                        <span class="card-amount">$3,500</span>
+                                    </div>
+                                </div>
+                                <div class="summary-card unpaid">
+                                    <div class="card-icon">$</div>
+                                    <div class="card-content">
+                                        <span class="card-label">Unpaid</span>
+                                        <span class="card-amount">$3,500</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="payment-list">
+                                <div class="payment-item">
+                                    <div class="payment-info">
+                                        <div class="payment-amount">$6,000</div>
+                                        <div class="payment-desc">Monthly Rent (900 SE County Road)</div>
+                                        <div class="payment-details">
+                                            <div class="avatar"></div>
+                                            <span>Due Date 15.04.2022</span>
+                                            <span>Days Overdue 0 days</span>
+                                        </div>
+                                    </div>
+                                    <button class="status-btn paid">Paid</button>
+                                </div>
+                                <div class="payment-item">
+                                    <div class="payment-info">
+                                        <div class="payment-amount">$2,500</div>
+                                        <div class="payment-desc">Monthly Rent (3500 Griffin Callahan)</div>
+                                        <div class="payment-details">
+                                            <div class="avatar"></div>
+                                            <span>Due Date 12.04.2022</span>
+                                            <span>Days Overdue 0 days</span>
+                                        </div>
+                                    </div>
+                                    <button class="status-btn paid">Paid</button>
+                                </div>
+                                <div class="payment-item">
+                                    <div class="payment-info">
+                                        <div class="payment-amount">$1,350</div>
+                                        <div class="payment-desc">Monthly Rent (2001 Se Moses Dairy)</div>
+                                        <div class="payment-details">
+                                            <div class="avatar"></div>
+                                            <span>Due Date 08.04.2022</span>
+                                            <span>Days Overdue 0 days</span>
+                                        </div>
+                                    </div>
+                                    <button class="status-btn paid">Paid</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="phone-bottom-nav">
+                            <div class="nav-item active">
+                                <i class="fas fa-th"></i>
+                            </div>
+                            <div class="nav-item">
+                                <i class="fas fa-calendar"></i>
+                            </div>
+                            <div class="nav-item">
+                                <i class="fas fa-bookmark"></i>
+                            </div>
+                            <div class="nav-item">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About LEQA</h2>
+                <p class="section-subtitle">Smarter. Simpler. Stress-Free Property Management.</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>LEQA is a virtual property assistant of the next-generation property management platform LetQuickly.AI. Together, they transform how owners and tenants connect to automating everything from rent reminders to maintenance updates, so you can focus on living, not managing.</p>
+                </div>
+                <div class="about-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>AI-Powered Communication</h3>
+                        <p>Your personal assistant manages routine chats and requests between owners and tenants.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>One Unified Dashboard</h3>
+                        <p>Rent, agreements, payments, and maintenance requests, all in one simple view.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Hassle-Free Maintenance</h3>
+                        <p>Issues are raised, assigned, and tracked automatically, without manual follow-ups.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="60">0</div>
+                    <div class="stat-label">Fewer Missed Payments</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="90">0</div>
+                    <div class="stat-label">Faster Communication</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="100">0</div>
+                    <div class="stat-label">Transparency</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Features That Make a Difference</h2>
+                <p class="section-subtitle">Between Owner and Tenant</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-column">
+                    <h3 class="feature-column-title">Owners</h3>
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Track rent status and dues instantly</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Get AI insights on payment trends</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Manage multiple properties at once</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Send reminders without lifting a finger</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="feature-column">
+                    <h3 class="feature-column-title">Tenants</h3>
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Pay rent and deposits easily</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Chat directly with LEQA anytime for quick support</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Raise maintenance requests seamlessly</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Receive instant updates from owner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How It Works</h2>
+            </div>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Create Your Account</h3>
+                        <p>Sign up and set up your profile in minutes</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Set Up Properties</h3>
+                        <p>Add your properties and tenant agreements</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Let the AI Handle It</h3>
+                        <p>Our AI manages communication and tasks</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Track Everything</h3>
+                        <p>Monitor all activities from your dashboard</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Be among the first to experience LetQuickly.AI</h2>
+                <p>Join our waitlist to get early access and exclusive launch benefits.</p>
+                <div class="email-signup">
+                    <input type="email" placeholder="Enter Email here" class="email-input">
+                    <button class="btn-primary">Get Notified</button>
+                </div>
+                <p class="privacy-note">We respect your privacy. No spam.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2>Get in Touch</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>hello@letquickly.ai</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+1-123 456 786</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-container">
+                        <svg class="logo-icon" width="40" height="40" viewBox="0 0 50 50" fill="none">
+                            <!-- House outline -->
+                            <path d="M25 5L45 20V40H35V25H15V40H5V20L25 5Z" stroke="#0891b2" stroke-width="2" fill="none"/>
+                            <!-- House roof -->
+                            <path d="M25 5L45 20H5L25 5Z" fill="#0891b2"/>
+                            <!-- Windows -->
+                            <rect x="20" y="28" width="6" height="6" fill="#0891b2"/>
+                            <rect x="29" y="28" width="6" height="6" fill="#0891b2"/>
+                            <!-- Key integrated in house -->
+                            <circle cx="35" cy="15" r="4" fill="#0891b2"/>
+                            <circle cx="35" cy="15" r="2" fill="white"/>
+                            <path d="M35 19L35 25" stroke="#0891b2" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M33 23L37 23L35 27L33 23Z" fill="#0891b2"/>
+                        </svg>
+                        <span>LetQuickly</span>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#features">Features</a>
+                    <a href="#how-it-works">How It Works</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LetQuickly. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
